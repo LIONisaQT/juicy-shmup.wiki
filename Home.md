@@ -16,8 +16,8 @@ Juicy Shmup is, at its core, a top-down shoot 'em up. Taking inspiration from [J
 | Weapons | 7.6% | Nothing yet on what different bullet logic, just have a simple bullet for now. |
 | Power-ups | 0% | I have a bunch of ideas, but other things are priority. |
 
-## Trello board
-[Here](https://trello.com/b/2u73k5l1) is a link to the Trello board to watch progress.
+## [Trello board](https://trello.com/b/2u73k5l1)
+Click the title for a link to the Trello board to watch my progress.
 
-## Dev Blog
-[Here](https://github.com/LIONisaQT/juicy-shmup/wiki/Dev-Blog) is a link to my dev blog for this project.
+## [Dev blog](https://github.com/LIONisaQT/juicy-shmup/wiki/Dev-Blog)
+Click the title for a link to my dev blog for this project.
