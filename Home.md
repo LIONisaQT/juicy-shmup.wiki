@@ -18,3 +18,6 @@ Juicy Shmup is, at its core, a top-down shoot 'em up. Taking inspiration from [J
 
 ## Trello board
 [Here](https://trello.com/b/2u73k5l1) is a link to the Trello board to watch progress.
+
+## Dev Blog
+[Here](https://github.com/LIONisaQT/juicy-shmup/wiki/Dev-Blog) is a link to my dev blog for this project.
