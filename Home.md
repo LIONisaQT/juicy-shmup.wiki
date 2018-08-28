@@ -1,3 +1,20 @@
-### Welcome to the juicy-shmup wiki!
+# Welcome to the juicy-shmup wiki!
 
 I document/blog my progress here, hopefully somewhat consistently.
+
+Juicy Shmup is, at its core, a top-down shoot 'em up. Taking inspiration from [Juicy Breakout](http://grapefrukt.com/f/games/juicy-breakout/), I wanted to build a simple game that felt satisfying to play. That means crisp sounds, particle effects, screen shake, and all that good stuff--all while keeping the core loop the same.
+
+## Hit list of things I want
+
+| **Feature** | **Completion** | **Notes** |
+| :--- | :--- | :--- |
+| Screen shake | 90% | Might need to tweak values when more space entities are added. Right now uses Math.random, I want to use Perlin noise instead. |
+| Box2DLights | 37.5% | Implementation done, need to actually add lights to more entities. |
+| Particle effects | 28.5% | Initial particle effect done and plays when an enemy dies, but need more different particles on different actions, such as shooting. |
+| Enemy logic | 1% | Enemies only die and move back to the top when the reach the bottom of the screen, not really fun. |
+| Scoring | 0% | I have an idea in mind, but haven't gotten around to implementing it at all yet. |
+| Weapons | 7.6% | Nothing yet on what different bullet logic, just have a simple bullet for now. |
+| Power-ups | 0% | I have a bunch of ideas, but other things are priority. |
+
+## Trello board
+[Here](https://trello.com/b/2u73k5l1) is a link to the Trello board to watch progress.
