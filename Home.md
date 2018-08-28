@@ -11,10 +11,10 @@ Juicy Shmup is, at its core, a top-down shoot 'em up. Taking inspiration from [J
 | Screen shake | 90% | Might need to tweak values when more space entities are added. Right now uses Math.random, I want to use Perlin noise instead. Inspired by [this GDC talk](https://www.youtube.com/watch?v=tu-Qe66AvtY). |
 | Box2DLights | 37.5% | Implementation done, need to actually add lights to more entities. |
 | Particle effects | 28.5% | Initial particle effect done and plays when an enemy dies, but need more different particles on different actions, such as shooting. |
-| Enemy logic | 1% | Enemies only die and move back to the top when the reach the bottom of the screen, not really fun. |
-| Scoring | 0% | I have an idea in mind, but haven't gotten around to implementing it at all yet. |
-| Weapons | 7.6% | Nothing yet on what different bullet logic, just have a simple bullet for now. |
-| Power-ups | 0% | I have a bunch of ideas, but other things are priority. |
+| Enemy logic | 1% | Enemies only die and move back to the top when the reach the bottom of the screen, not really fun. A couple enemies would be nice, a couple would be nice, anything extra is a stretch goal. |
+| Scoring | 0% | I have an idea in mind, but haven't gotten around to implementing it at all yet. Might be a stretch goal, depends on how fast I can do enemies. |
+| Weapons | 7.6% | Nothing yet on what different bullet logic, just have a simple bullet for now. Like enemies, a couple weapons should be good, any extras are nice stretch goals. |
+| Power-ups | 0% | I have a bunch of ideas, but other things are priority. Mostly stretch goal. |
 
 ## [Trello board](https://trello.com/b/2u73k5l1)
 Click the title for a link to the Trello board to watch my progress.
