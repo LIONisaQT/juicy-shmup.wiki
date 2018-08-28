@@ -8,7 +8,7 @@ Juicy Shmup is, at its core, a top-down shoot 'em up. Taking inspiration from [J
 
 | **Feature** | **Completion** | **Notes** |
 | :--- | :--- | :--- |
-| Screen shake | 90% | Might need to tweak values when more space entities are added. Right now uses Math.random, I want to use Perlin noise instead. |
+| Screen shake | 90% | Might need to tweak values when more space entities are added. Right now uses Math.random, I want to use Perlin noise instead. Inspired by [this GDC talk](https://www.youtube.com/watch?v=tu-Qe66AvtY). |
 | Box2DLights | 37.5% | Implementation done, need to actually add lights to more entities. |
 | Particle effects | 28.5% | Initial particle effect done and plays when an enemy dies, but need more different particles on different actions, such as shooting. |
 | Enemy logic | 1% | Enemies only die and move back to the top when the reach the bottom of the screen, not really fun. |
