@@ -1,4 +1,4 @@
-Welcome to the juicy-shmup wiki!
+Welcome to the Juicy Shmup wiki!
 
 I document/blog my progress here, hopefully somewhat consistently.
 
