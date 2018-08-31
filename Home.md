@@ -12,9 +12,9 @@ Juicy Shmup is, at its core, a top-down shoot 'em up. Taking inspiration from [J
 | Box2DLights | 75% | Implementation done, need to actually add lights to more entities. |
 | Particle effects | 50% | Initial particle effect done and plays when an enemy dies, but need more different particles on different actions, such as shooting. |
 | Game speed controls | 33% | Because slow-mo looks cool. Implementation done, but I need to go around and make sure things are properly using the speed multiplier. |
+| Weapons | 7.6% | Nothing yet on what different bullet logic, just have a simple bullet for now. Like enemies, a couple weapons should be good, any extras are nice stretch goals. |
 | Enemy logic | 1% | Enemies only die and move back to the top when the reach the bottom of the screen, not really fun. A couple enemies would be nice, a couple would be nice, anything extra is a stretch goal. |
 | Scoring | 0% | I have an idea in mind, but haven't gotten around to implementing it at all yet. Might be a stretch goal, depends on how fast I can do enemies. |
-| Weapons | 7.6% | Nothing yet on what different bullet logic, just have a simple bullet for now. Like enemies, a couple weapons should be good, any extras are nice stretch goals. |
 | Power-ups | 0% | I have a bunch of ideas, but other things are priority. Mostly stretch goal. |
 
 ## [Trello board](https://trello.com/b/2u73k5l1)
