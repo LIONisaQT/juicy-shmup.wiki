@@ -30,7 +30,7 @@ A quick idea was a shooter without shooting. While it was easy to think up of, i
 
 ## Action-Stealth without Direct Manipulation
 
-The idea we ran with was an action-stealth game where the player, as a ghost, wouldn't be able to directly interact with the living guards of a museum. The original idea was the player, as the ghost of a dead security officer, had to indirectly influence his inept, living comrades into finding the cat burglar running around the museum.
+The idea we ran with was an action-stealth game where the player wouldn't be able to directly interact with the living guards of a museum. The original idea was the player, as the ghost of a dead security officer, had to indirectly influence his inept, living comrades into finding the cat burglar running around the museum.
 
 However, we knew we didn't have time to figure out an AI for the guards and an AI for the thief, so we slightly altered the idea. Now we were a ghost after material wealth, escorting a slow-moving robot following a predetermined path through the museum. Once the patrolling guards see the robot, it was game over. To prevent this, the player must go around flicking light switches, turning on and off sound players, and knocking over vases to distract the guards. Once the robot made it to the end of the museum, the player wins.
 
