@@ -1,3 +1,5 @@
+![juicy_demo_0](https://github.com/LIONisaQT/LIONisaQT.github.io/blob/master/static/img/1_minshmup/juicy_demo_0.gif)
+
 Welcome to the Juicy Shmup wiki!
 
 I document/blog my progress here, hopefully somewhat consistently.
