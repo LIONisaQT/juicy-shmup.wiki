@@ -22,7 +22,7 @@ __________
 
 To remove the tetrominoes, the player had to flush the pieces manually with a button, and the game would calculate the difference between the area of the flushing space and the total area of the tetrominoes the player managed to fit in that space. Their score would be the percentage of space covered per flush.
 
-However, we couldn't figure out how the player would rotate and push the blocks, because it could potentially be difficult for the player to move the block in a certain manner. This turned out to be a huge mistake, because in retrospect, _who cares_? It was supposed to be a fun little jam, where the #1 goal is push out a working, semi-fun game--balance be damned. It was a fun idea, and I may revisit it in the future.
+However, we couldn't figure out how the player would rotate and push the blocks, because it could potentially be difficult for the player to move the block in a certain manner. This turned out to be a huge mistake, because in retrospect, _who cares_? It was supposed to be a fun little jam, where the #1 goal is pushing out a working, semi-fun game--balance be damned. It was a fun idea, and I may revisit it in the future.
 
 ## Shooter without Shooting
 
