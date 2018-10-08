@@ -23,6 +23,8 @@ In the pursuit of providing flow to the player, I've written a rudimentary enemy
 
 Right now, it's checking the score delta every five seconds. If the score delta passes a certain threshold, the director will decrease the time between enemy spawns. If the delta remains stagnant, it'll ramp up the enemy spawns less, and after 15 seconds (three checks) of failure, the director will decrease the rate of enemy spawns.
 
+I want to switch to checking time since last enemy was killed, that way I don't have to check score delta every five seconds. Then enemy spawn rates are more responsive instead of timed check.
+
 #### What about enemy types?
 
 The game will throw more advanced enemy types after passing raw score thresholds. If the player has been playing for a certain amount of time, they should be expected to defeat lower level enemies without even thinking about it. Better score delta should therefore increase the potential raw score of the player, quickly allowing them to pass the threshold of advanced enemy spawn.
