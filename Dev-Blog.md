@@ -9,3 +9,6 @@ Hopefully I'll blog about what I've been doing. Maybe not every day, but at leas
 ## September
   * [[Tue, Sep 4, 2018]]
   * [[Thu, Sep 13, 2018]]
+
+## October
+  * [[Mon, Oct 8, 2018]]
